@@ -61,7 +61,7 @@ ax2.annotate('THE PARADOX:\nEconomic Wealth vs.\nLagging Investment',
              bbox=dict(boxstyle="round,pad=0.5", fc="#f9f9f9", ec="grey", alpha=0.9))
 
 
-ax2.annotate('STRATEGIC SHIFT:\nHuman Capital Focus',
+ax2.annotate('2020: Pandemic Effect\n(GDP Contraction)'
              xy=(2020, 4.4), xytext=(2008, 5.0),
              arrowprops=dict(facecolor='darkgreen', shrink=0.05, width=1.5, headwidth=8),
              fontsize=12, fontweight='bold', color='darkgreen',
